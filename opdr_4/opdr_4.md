@@ -57,6 +57,18 @@ FROM klanten
 GROUP BY Plaats;
 
 * Geef naam en datum van de klanten die voor de maand April een reis hebbben geboekt.
-
+SELECT naam FROM klanten
+JOIN boekingen
+ON klanten.Klantnummer = boekingen.Klantnummer
+WHERE MONTH(boekingen.Boekdatum) = 4;
 
 * Geef de namen van klanten, het werelddeel van de bestemming en het aantal dagen van de reis voor boekingen van minimaal 15 dagen.
+SELECT klanten.Naam, bestemmingen.werelddeel, reizen.`aantal dagen`
+FROM klanten
+JOIN boekingen
+ON klanten.Klantnummer = boekingen.Klantnummer
+JOIN reizen
+ON reizen.Reisnummer = boekingen.Reisnummer
+JOIN bestemmingen
+ON reizen.Bestemmingcode = bestemmingen.Bestemmingcode
+WHERE reizen.`aantal dagen` >= 15;
