@@ -19,6 +19,9 @@
 -- Table structure for table `cameras`
 --
 
+CREATE DATABASE fits;
+USE fits;
+
 DROP TABLE IF EXISTS `cameras`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!40101 SET character_set_client = utf8 */;
