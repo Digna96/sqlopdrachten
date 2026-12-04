@@ -18,6 +18,8 @@
 --
 -- Table structure for table `buildings`
 --
+create database idscan1;
+use idscan1;
 
 DROP TABLE IF EXISTS `buildings`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
